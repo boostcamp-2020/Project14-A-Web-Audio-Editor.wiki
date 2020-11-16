@@ -7,7 +7,7 @@
 - [ERD]
 
 ### 📌 Rules
-- [Ground Rule]
+- [Ground Rule](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%F0%9F%8C%B314%EC%A1%B0-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0%F0%9F%8C%B3)
 - [Commit Convention](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Commit-Convention)
 - [Coding Convention](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Coding-Convention)
 - [PR Convention](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/PR-Convention)
