@@ -1,4 +1,4 @@
-## PR Convention
+## 💪PR Convention
 
 ```
 ## 📕 제목
