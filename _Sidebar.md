@@ -1,0 +1,35 @@
+### [🙆🏻‍♂️ Home](https://github.com/boostcamp-2020/IssueTracker-37/wiki)
+
+### 👨🏻‍💻 Tech
+- [Git Flow]
+- [Backlog]
+- [API Document]
+- [ERD]
+
+### 💁🏻 Rules
+- [Ground Rule]
+- [Commit Convention]
+- [Coding Convention]
+- [PR Convention]
+
+### 📝 Agile Process
+<details><summary> 📆 1주차 Sprint</summary>
+
+<br>
+
+- [2020-11-16]
+
+
+</details>
+
+<details><summary> 📆 2주차 Sprint</summary>
+
+- [2020-11-16]
+
+
+<br>
+
+- [2020-11-02]
+
+</details>
+
