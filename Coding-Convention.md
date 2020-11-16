@@ -1,0 +1,11 @@
+## 코딩 컨벤션
+- 파일네이밍
+    - 프론트엔드
+        - 컴포넌트 → PascalCase
+        - 외 → cammelCase
+    - 백엔드
+        - kebab-case : 알파벳 소문자, 하이픈(-) 으로만 작성한다.
+- 상수 → SNAKE_CASE
+- 함수 및 변수 → cammelCase
+- 컴포넌트 → PascalCase
+- html id + className → exam-id : 알파벳 소문자, 하이픈(-)으로만 작성한다.
