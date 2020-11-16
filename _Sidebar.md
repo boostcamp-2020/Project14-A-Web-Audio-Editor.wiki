@@ -6,7 +6,7 @@
 - [API Document]
 - [ERD]
 
-### 💁🏻 Rules
+### 📌 Rules
 - [Ground Rule]
 - [Commit Convention](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Commit-Convention)
 - [Coding Convention](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Coding-Convention)
