@@ -8,6 +8,7 @@ J098 | 송원석([@Songwonseok](https://github.com/Songwonseok))
 J104 | 신우진([@wooojini](https://github.com/wooojini))
 J206 | 최정은([@Jeongeun-Choi](https://github.com/Jeongeun-Choi))
 
+<br>
 
 ###  👨🏻‍💻 타임 테이블
 . | 월 | 화 | 수 | 목 | 금 
@@ -20,6 +21,8 @@ J206 | 최정은([@Jeongeun-Choi](https://github.com/Jeongeun-Choi))
 17:00 ~ 18:00 | 개발 | 개발 | 개발 | 개발 | 마스터 피드백
 18:00 ~ 18:30 | 개발 | 개발 | 개발 | PR & Merge | 회고
 18:30 ~ 19:00 | 팀 회고 | 팀 회고 | 팀 회고 | 코드 프리징 | 회고
+
+<br>
 
 ### 🏃 주간 활동
 | Week1         | 활동                                   |
