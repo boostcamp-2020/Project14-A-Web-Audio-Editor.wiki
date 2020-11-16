@@ -1,7 +1,7 @@
 # 💻 Online Audio Editor
 ## Group-40
 ### 🐒 팀원
-캠퍼ID | 이름
+캠퍼 ID | 이름
 --- | ---
 J064 | 류남광([@pieisland](https://github.com/pieisland))
 J098 | 송원석([@Songwonseok](https://github.com/Songwonseok))
