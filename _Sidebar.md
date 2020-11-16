@@ -8,7 +8,7 @@
 
 ### 💁🏻 Rules
 - [Ground Rule]
-- [Commit Convention]
+- [Commit Convention](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Commit-Convention)
 - [Coding Convention](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Coding-Convention)
 - [PR Convention](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/PR-Convention)
 
