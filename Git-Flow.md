@@ -1,4 +1,5 @@
 ## 🔥 Branch 전략
+![브랜치전략v1 0 0](https://user-images.githubusercontent.com/32856129/99233323-6e5f0c80-2836-11eb-99c7-1e08c94a6009.jpg)
 - **master** : 제품으로 출시될 수 있는 브랜치
 - **develop** : 다음 배포를 위해 개발하는 브랜치이다
 - **feature** : develop에서 파생하며, 한 기능 단위를 개발하는 브랜치
