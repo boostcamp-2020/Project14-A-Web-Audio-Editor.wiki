@@ -1,4 +1,5 @@
-## Group**
+# 💻 Online Audio Editor
+## Group-40
 ### 팀원
 캠퍼ID | 이름
 --- | ---
