@@ -9,7 +9,7 @@
 ### 💁🏻 Rules
 - [Ground Rule]
 - [Commit Convention]
-- [Coding Convention]
+- [Coding Convention](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Coding-Convention)
 - [PR Convention]
 
 ### 📝 Agile Process
