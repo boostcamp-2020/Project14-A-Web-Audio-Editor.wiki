@@ -23,13 +23,4 @@
 
 </details>
 
-<details><summary> 📆 2주차 Sprint</summary>
-
-- [2020-11-23]
-
-
-<br>
-
-
-</details>
 
