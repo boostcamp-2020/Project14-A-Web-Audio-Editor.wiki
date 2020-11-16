@@ -3,10 +3,11 @@
 ### 🐒 팀원
 캠퍼ID | 이름
 --- | ---
-J064 | 류남광
-J098 | 송원석
-J104 | 신우진
-J206 | 최정은
+J064 | 류남광([@pieisland](https://github.com/pieisland))
+J098 | 송원석([@Songwonseok](https://github.com/Songwonseok))
+J104 | 신우진([@wooojini](https://github.com/wooojini))
+J206 | 최정은([@Jeongeun-Choi](https://github.com/Jeongeun-Choi))
+
 
 ###  👨🏻‍💻 타임 테이블
 . | 월 | 화 | 수 | 목 | 금 
