@@ -1,7 +1,7 @@
 ### [🙆🏻‍♂️ Home](https://github.com/boostcamp-2020/IssueTracker-37/wiki)
 
 ### 👨🏻‍💻 Tech
-- [Git Flow]
+- [Git Flow](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Git-Flow)
 - [Backlog]
 - [API Document]
 - [ERD]
