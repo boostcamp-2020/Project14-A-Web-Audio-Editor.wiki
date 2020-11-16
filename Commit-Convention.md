@@ -1,5 +1,5 @@
 
-## commit
+## ✨commit
 - [Udacity Commit Message Style](http://udacity.github.io/git-styleguide/)
 - 템플릿
 
