@@ -1,4 +1,4 @@
-### [🏡  Home](https://github.com/boostcamp-2020/IssueTracker-37/wiki)
+### [🏡  Home](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki)
 
 ### 📄  Documents
 - [Git Flow](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Git-Flow)
