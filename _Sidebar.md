@@ -3,8 +3,6 @@
 ### 📄  Documents
 - [Git Flow](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Git-Flow)
 - [Backlog]
-- [API Document]
-- [ERD]
 
 ### 📌 Rules
 - [Ground Rule](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Ground-Rule)
