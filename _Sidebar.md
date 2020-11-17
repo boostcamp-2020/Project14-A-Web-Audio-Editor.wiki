@@ -11,11 +11,11 @@
 - [Tag](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Tag)
 
 ### 📝 Agile Process
-<details><summary> 📆 1주차 Sprint</summary>
+<details><summary> 📆 Week1 Meeting Log</summary>
 
 <br>
 
-- [2020-11-17]
+- [[2020-11-17]-Daily Scrum](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-11-17%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 
 </details>
