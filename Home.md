@@ -30,3 +30,5 @@ J206 | 최정은([@Jeongeun-Choi](https://github.com/Jeongeun-Choi))
 | Week1         | 활동                                   |
 |---------------| -------------------------------------- |
 | Day1          | 팀 빌딩, 팀 그라운드 룰, 일정 설정, Git 컨벤션(브랜치전략, commit 템플릿, PR 템플릿, Tag) 설정, Task(issue 크기, 생성시점 등) 설정 방식 논의 |
+| Day2          | Backlog(Feature list, 우선순위 등) 작성, UI Prototype 작성,  |
+| Day3          | UI Prototype 완성, UX를 고려한 에디터 디자인 회의, 사용자 관점 화면 단위 기능 논의, 오디오 이펙터 기능 적용방식 논의  |
