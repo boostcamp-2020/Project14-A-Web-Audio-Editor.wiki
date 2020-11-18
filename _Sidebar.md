@@ -2,7 +2,7 @@
 
 ### 📄  Documents
 - [Git Flow](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Git-Flow)
-- [기획서](https://docs.google.com/spreadsheets/d/1ZoTfiz2Xp6zMLeoMBCQh92WXsfrWK2l9ub7BYrSY0Ow/edit#gid=0)
+- [Backlog](https://docs.google.com/spreadsheets/d/1ZoTfiz2Xp6zMLeoMBCQh92WXsfrWK2l9ub7BYrSY0Ow/edit#gid=0)
 
 ### 📌 Rules
 - [Ground Rule](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Ground-Rule)
