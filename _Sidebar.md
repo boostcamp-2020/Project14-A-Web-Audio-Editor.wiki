@@ -9,9 +9,9 @@
 
 ### 📌 Rules
 - [Ground Rule](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Ground-Rule)
-- [Commit Convention](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Commit-Convention)
+- [Commit Template](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Commit-Convention)
+- [PR Template](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/PR-Convention)
 - [Coding Convention](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Coding-Convention)
-- [PR Convention](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/PR-Convention)
 - [Tag](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Tag)
 
 ### 📝 Agile Process
