@@ -3,7 +3,9 @@
 ### 📄  Documents
 - [Git Flow](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Git-Flow)
 - [Backlog](https://docs.google.com/spreadsheets/d/1ZoTfiz2Xp6zMLeoMBCQh92WXsfrWK2l9ub7BYrSY0Ow/edit#gid=0)
-- [UI Prototype](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/files/5560983/Online.Audio.Editor.pdf)
+- [UI Prototype](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/files/5561189/Online.Audio.Editor.pdf)
+  - [Prototype Demo URL](https://ovenapp.io/view/q5bGJWiAvVedUkqksVhGGjf8NpimvrDb/)
+
 
 ### 📌 Rules
 - [Ground Rule](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Ground-Rule)
