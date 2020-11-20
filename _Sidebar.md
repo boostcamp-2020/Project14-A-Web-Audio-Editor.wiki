@@ -34,7 +34,7 @@
 
 - FE
   - Official Docs
-  - Blogs
+  - Blogs 
     - [Toast UI - Web Audio API](https://ui.toast.com/weekly-pick/ko_20160321/)
     - [컴퓨터는 어떻게 소리를 들을까?](https://evan-moon.github.io/2019/07/10/javascript-audio-waveform/)
     - [[JavaScript 오디오 이펙터 만들기] 소리의 흐름을 파악하자](https://evan-moon.github.io/2019/08/19/javascript-audio-effectors-gain/)
