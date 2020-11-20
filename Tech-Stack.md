@@ -5,12 +5,14 @@
 - Web Audio API
 - Styled-components
 - canvas
+- pm2
 
 ## 백엔드 기술 스택 👨‍💻
 - Node.js
 - TypeORM
 - MySQL
 - SQlite
+- Nginx
 
 ## 공통 기술 스택 🧚‍♀️
 - Jest
