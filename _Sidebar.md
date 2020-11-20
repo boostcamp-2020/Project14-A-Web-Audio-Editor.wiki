@@ -45,6 +45,5 @@
 
 
 ### 🙈 Activity
-- [첫만남...]()
-
+- [커밍아웃](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5BActivity%5D---%EC%BB%A4%EB%B0%8D%EC%95%84%EC%9B%83)
 
