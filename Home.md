@@ -33,3 +33,4 @@ J206 | 최정은([@Jeongeun-Choi](https://github.com/Jeongeun-Choi))
 | Day2          | 기존 Online Audio Editor 리서치 및 공유, Backlog(Feature list, 우선순위 등) 작성, UI Prototype 작성,  |
 | Day3          | UI Prototype 완성, UX를 고려한 에디터 디자인 회의, 사용자 관점 화면 단위 기능 정의, 오디오 이펙터 기능 적용방식 논의  |
 | Day4          | FE 프로젝트 구조 설계 및 환경설정, FE 기초 작업(Global Style, React-Routing) |
+| Day5          | BE 프로젝트 구조 설계 및 환경설정, Backlog 보완|
