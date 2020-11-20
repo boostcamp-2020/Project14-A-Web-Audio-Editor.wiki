@@ -4,6 +4,7 @@
 - Redux
 - Web Audio API
 - Styled-components
+- canvas
 
 ## 백엔드 기술 스택 👨‍💻
 - Node.js
