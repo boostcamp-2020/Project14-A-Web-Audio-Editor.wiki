@@ -26,4 +26,17 @@
 - [[2020-11-20]-Daily Scrum](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-11-20%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
+### 📎 Research
+<details><summary> 🔍 References </summary>
+
+- FE
+  - Official Docs
+  - Blogs
+    - [Toast UI - Web Audio API](https://ui.toast.com/weekly-pick/ko_20160321/)
+    - [컴퓨터는 어떻게 소리를 들을까?](https://evan-moon.github.io/2019/07/10/javascript-audio-waveform/)
+    - [[JavaScript 오디오 이펙터 만들기] 소리의 흐름을 파악하자](https://evan-moon.github.io/2019/08/19/javascript-audio-effectors-gain/)
+- BE 
+  - Official Docs
+  - Blogs
+
 <br>
