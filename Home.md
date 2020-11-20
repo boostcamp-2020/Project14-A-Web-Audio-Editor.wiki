@@ -1,4 +1,4 @@
-# 💻 Online Audio Editor
+# 💻 AUDI (AUdio eDItor)(가제)
 ## Group-14-A
 ### 🐒 팀원
 캠퍼 ID | 이름
