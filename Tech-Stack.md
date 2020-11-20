@@ -1,10 +1,9 @@
 ## 프론트 기술 스택 👩‍💻
 - React.js
-- Styled-components
-- Font Awesome
+- React-Router
 - Redux
 - Web Audio API
-- React-Router
+- Styled-components
 
 ## 백엔드 기술 스택 👨‍💻
 - Node.js
@@ -13,7 +12,6 @@
 - SQlite
 
 ## 공통 기술 스택 🧚‍♀️
-- dotenv
 - Jest
 - TypeScript
-- ESlint/Tslint/prettier
+- ESlint/TSlint/Prettier
