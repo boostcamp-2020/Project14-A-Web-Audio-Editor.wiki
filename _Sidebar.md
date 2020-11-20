@@ -26,8 +26,11 @@
 - [[2020-11-20]-Daily Scrum](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-11-20%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
+
 ### 📎 Research
 <details><summary> 🔍 References </summary>
+
+<br>
 
 - FE
   - Official Docs
@@ -38,5 +41,10 @@
 - BE 
   - Official Docs
   - Blogs
+</details>
 
-<br>
+
+### 🙈 Activity
+- [첫만남...]()
+
+
