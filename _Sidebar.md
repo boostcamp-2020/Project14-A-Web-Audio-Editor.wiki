@@ -40,6 +40,9 @@
     - [[JavaScript 오디오 이펙터 만들기] 소리의 흐름을 파악하자](https://evan-moon.github.io/2019/08/19/javascript-audio-effectors-gain/)
 - BE 
   - Official Docs
+    - [typeorm](https://typeorm.io/#/connection)
+    - [class-validator](https://github.com/typestack/class-validator)
+    - [typeorm-transactional-cls-hooked](https://github.com/odavid/typeorm-transactional-cls-hooked)
   - Blogs
 </details>
 
