@@ -2,7 +2,7 @@
 
 ### 🐒 팀원
 <div style="width:100%; display:flex; justify-content:center;">
-  <img src="https://user-images.githubusercontent.com/32856129/99793411-011be600-2b6c-11eb-9cd8-59b51bb5342c.png" width=700/>
+  <img src="https://user-images.githubusercontent.com/32856129/99793411-011be600-2b6c-11eb-9cd8-59b51bb5342c.png" width=800/>
 </div>
 
 |           류남광(J064)<br/>[@pieisland](https://github.com/pieisland)          | 송원석(J098)<br/>[@Songwonseok](https://github.com/Songwonseok) | 신우진(J104)<br/> [@wooojini](https://github.com/wooojini) | 최정은(J206)<br/> [@Jeongeun-Choi](https://github.com/Jeongeun-Choi)          |
