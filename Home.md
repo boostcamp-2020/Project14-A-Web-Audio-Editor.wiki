@@ -1,5 +1,5 @@
-# 💻 AUDI (AUdio eDItor)(가제)
-## Group-14-A
+# 💻 AUDI (AUdio eDItor)
+
 ### 🐒 팀원
 캠퍼 ID | 이름
 --- | ---
