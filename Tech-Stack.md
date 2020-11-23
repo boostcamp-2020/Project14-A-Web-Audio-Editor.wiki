@@ -12,7 +12,7 @@
 - TypeORM
 - MySQL
 - SQlite
-- Nginx
+- ~~Nginx~~
 
 ## 공통 기술 스택 🧚‍♀️
 - Jest
