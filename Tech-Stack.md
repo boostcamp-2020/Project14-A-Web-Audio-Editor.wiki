@@ -1,5 +1,5 @@
 ## 프론트 기술 스택 👩‍💻
-- React.js
+- ~~React.js~~
 - React-Router
 - Redux
 - Web Audio API
