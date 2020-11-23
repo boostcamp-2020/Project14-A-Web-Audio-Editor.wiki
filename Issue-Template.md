@@ -1,5 +1,4 @@
-## issue 템플릿
-- Feature Template
+## Feature Template
 ```
 ## 💁 설명
 
@@ -27,7 +26,7 @@ Github 이슈 설명
 
 ```
 
-- Bug Template
+## Bug Template
 ```
 ## 💁 설명
 
