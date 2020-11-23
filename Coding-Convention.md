@@ -1,7 +1,8 @@
 ## 🐾 코딩 컨벤션
 - 파일네이밍
     - 프론트엔드
-        - 컴포넌트 → PascalCase
+        - 컴포넌트 파일이름 → PascalCase
+        - 커스텀 태그이름 → kebab-case
         - 외 → cammelCase
     - 백엔드
         - kebab-case : 알파벳 소문자, 하이픈(-) 으로만 작성한다.
