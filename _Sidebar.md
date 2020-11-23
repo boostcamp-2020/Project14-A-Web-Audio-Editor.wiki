@@ -7,7 +7,7 @@
   - [Prototype Demo URL](https://ovenapp.io/view/q5bGJWiAvVedUkqksVhGGjf8NpimvrDb/)
 - [Tech Stack](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Tech-Stack)
 - [ERD](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/ERD)
-
+- [API](https://www.notion.so/API-2eac4712e1814bf09050c6045397bbca)
 
 ### 📌 Rules
 - [Ground Rule](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Ground-Rule)
