@@ -64,7 +64,7 @@
 
 <br>
 
-- [[2020-11-23]-Team 회고록]
+- [[2020-11-23]-Team 회고록](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-11-23%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
 
