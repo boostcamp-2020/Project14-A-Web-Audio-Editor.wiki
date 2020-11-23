@@ -6,6 +6,7 @@
 - [UI Prototype](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/files/5561189/Online.Audio.Editor.pdf)
   - [Prototype Demo URL](https://ovenapp.io/view/q5bGJWiAvVedUkqksVhGGjf8NpimvrDb/)
 - [Tech Stack](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Tech-Stack)
+- [ERD](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/ERD)
 
 
 ### 📌 Rules
