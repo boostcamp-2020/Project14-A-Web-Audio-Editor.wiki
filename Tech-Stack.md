@@ -3,7 +3,8 @@
 - React-Router
 - Redux
 - Web Audio API
-- Styled-components
+- ~~Styled-components~~
+- Sass
 - canvas
 - pm2
 
