@@ -50,6 +50,7 @@
   - [컴퓨터는 어떻게 소리를 들을까?](https://evan-moon.github.io/2019/07/10/javascript-audio-waveform/)
   - [[JavaScript 오디오 이펙터 만들기] 소리의 흐름을 파악하자](https://evan-moon.github.io/2019/08/19/javascript-audio-effectors-gain/)
   - [[MDN - 커스텀 엘리먼트 사용하기]](https://developer.mozilla.org/ko/docs/Web/Web_Components/Using_custom_elements)
+  - [웹 컴포넌트(1) — Keep calm and #UseThePlatform](https://kyu.io/%EC%9B%B9-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B81-keep-calm-and-usetheplatform/)
 </details>
 
 ### 🤔 회고
