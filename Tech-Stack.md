@@ -7,6 +7,7 @@
 - Sass
 - canvas
 - pm2
+- Vanila JS
 
 ## 백엔드 기술 스택 👨‍💻
 - Node.js
