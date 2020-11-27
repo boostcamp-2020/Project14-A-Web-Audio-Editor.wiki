@@ -58,6 +58,14 @@
   - [웹 컴포넌트(1) — Keep calm and #UseThePlatform](https://kyu.io/%EC%9B%B9-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B81-keep-calm-and-usetheplatform/)
 </details>
 
+### 👫피어세션
+<details><summary> 📆 Week2 Peer Session</summary>
+
+<br>
+
+- [[2020-11-27]-피어세션](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-11-27%5D-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98)
+</details>
+
 ### 🤔 회고
 <details><summary> 📆 Week1 Meeting Log</summary>
 
