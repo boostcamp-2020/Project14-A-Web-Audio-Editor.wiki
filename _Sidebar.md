@@ -40,6 +40,13 @@
 - [[2020-11-27]-Daily Scrum](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-11-27%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
+<details><summary> 📆 Week3 Meeting Log</summary>
+
+<br>
+
+- [[2020-11-30]-Daily Scrum](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-11-30%5D-Daily-Scrum)
+</details>
+
 ### 📎 Research
 <details><summary> 🔍 References </summary>
 
