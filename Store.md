@@ -1,0 +1,47 @@
+# Store
+
+```typescript=
+   state {
+       zoomState = {
+           배율 = 100(7500), 125(9375), 150(11250), 175(13125), 200(15000);
+           최소길이 = 5분
+           최소단위 = [0.008, 0.0064, 0.0053, 0.0046, 0.004], 
+       },
+       
+       - 100%(모든 파형), 125%, 150%, 175%, 200%
+       
+       sourceList = [
+           Source{
+               id: number
+               channelData:[....],          
+               parsedChannelData: [....],    80만개 => 20만개 => => 음원파일의 샘플링수, 44100(최대, 최소 뽑아내기)
+           },
+       ],
+       
+       audioTrackList = [
+         AudioTrack:   
+             sectionPriorityQueue:?[
+                 Section(Canvas){
+                   sourceId: Source.id,
+                   channelStartTime : 
+                   channelEndTime :
+                   parsedChannelStartTime : 
+                   parsedChannelEndTime :
+                   startTime : Track안에서의 시작시간
+                   length : Section의 길이 (end - start)
+                   effectList:[
+                       effect:{
+                           ....
+                       }
+                       ...
+                   ]
+               }
+               ...
+             ]
+         },
+         ...
+       ],
+       
+           
+   }
+``` 
