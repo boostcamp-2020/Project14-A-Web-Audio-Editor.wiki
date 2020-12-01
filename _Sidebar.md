@@ -45,6 +45,7 @@
 <br>
 
 - [[2020-11-30]-Daily Scrum](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-11-30%5D-Daily-Scrum)
+- [[2020-12-01]-Daily Scrum](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-12-1%5D-Daily-Scrum)
 </details>
 
 ### 📎 Research
