@@ -76,7 +76,9 @@
 <br>
 
 - [[2020-11-27]-피어세션](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-11-27%5D-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98)
+- [[2020-12-04]-피어세션](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-12-04%5D-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98)
 </details>
+
 
 ### 🤔 회고
 <details><summary> 📆 Week1 Meeting Log</summary>
@@ -84,7 +86,6 @@
 <br>
 
 - [[2020-11-20]-Team 회고록](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-11-20%5D-%ED%8C%80-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
-
 </details>
 
 <details><summary> 📆 Week2 Meeting Log</summary>
