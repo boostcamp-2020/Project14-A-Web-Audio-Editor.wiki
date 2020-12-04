@@ -1,4 +1,8 @@
-# Store
+## Store 구조 설계
+![fe (1)](https://user-images.githubusercontent.com/32856129/96208821-4c5d3a80-0fa9-11eb-948d-529523c417e2.jpeg)
+
+
+## Store 데이터 설계
 
 ```typescript=
    state {
