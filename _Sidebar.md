@@ -99,8 +99,17 @@
 
 - [[2020-11-27]-Team 회고록](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5BWeek2---AUDI-%5D-2%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
 
+</details>
+
+<details><summary> 📆 Week3 Meeting Log</summary>
+
+<br>
+
+- [[2020-12-04]-Team 회고록](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-12-04%5D-%ED%8C%80-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 
 </details>
+
+
 
 ### 🙈 Activity
 - [커밍아웃](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5BActivity%5D---%EC%BB%A4%EB%B0%8D%EC%95%84%EC%9B%83)
