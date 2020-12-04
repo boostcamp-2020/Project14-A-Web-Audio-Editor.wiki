@@ -79,8 +79,10 @@
 </details>
 
 <details><summary> 📆 Week3 Peer Session</summary>
-<br>
+
 - [[2020-12-04]-피어세션](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-12-04%5D-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98)
+
+- [[2020-12-04]-피어세션](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-12-04%5D-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98(22%EA%B7%B8%EB%A3%B9))
 </details>
 
 ### 🤔 회고
