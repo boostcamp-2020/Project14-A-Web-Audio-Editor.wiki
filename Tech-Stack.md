@@ -6,15 +6,15 @@
 - ~~Styled-components~~
 - Sass
 - canvas
-- pm2
+- ~~pm2~~
 - Vanila JS
 
 ## 백엔드 기술 스택 👨‍💻
-- Node.js
-- TypeORM
-- MySQL
-- SQlite
-- ~~Nginx~~
+- ~~Node.js~~
+- ~~TypeORM~~
+- ~~MySQL~~
+- ~~SQlite~~
+- Nginx
 
 ## 공통 기술 스택 🧚‍♀️
 - Jest
