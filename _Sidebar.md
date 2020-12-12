@@ -9,6 +9,7 @@
 - [ERD](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/ERD)
 - [API](https://www.notion.so/API-2eac4712e1814bf09050c6045397bbca)
 - [Store](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Store)
+- [Why we use Vanilla JS?](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Why-we-use-Vanilla-JS%3F)
 
 ### 📌 Rules
 - [Ground Rule](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Ground-Rule)
