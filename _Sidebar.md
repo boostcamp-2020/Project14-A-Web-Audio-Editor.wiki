@@ -123,4 +123,4 @@
 
 ### 🗑️ 휴지통
 - [API 문서](https://www.notion.so/API-2eac4712e1814bf09050c6045397bbca)
-- [ERD]()
+- [ERD](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/ERD)
