@@ -115,6 +115,8 @@
 ### 📢 기술공유
 - [[2020-12-07] 13-A팀과의 미팅](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-12-07%5D-%ED%8C%80-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0--(13-A,-14-A))
 
+### 🔉 Web Audio API
+- [AudioContext]()
 
 ### 🙈 Activity
 - [커밍아웃](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5BActivity%5D---%EC%BB%A4%EB%B0%8D%EC%95%84%EC%9B%83)
