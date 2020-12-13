@@ -118,6 +118,9 @@
 ### 🔉 Web Audio API
 - [AudioContext]()
 
+### 🚀Custom Element
+- [Custom Element](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Custom-Element)
+
 ### 🙈 Activity
 - [커밍아웃](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5BActivity%5D---%EC%BB%A4%EB%B0%8D%EC%95%84%EC%9B%83)
 - [정은어록](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%EC%A0%95%EC%9D%80-%EC%96%B4%EB%A1%9D)
