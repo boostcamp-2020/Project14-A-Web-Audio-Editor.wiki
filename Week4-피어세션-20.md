@@ -2,7 +2,7 @@
 
 ### project 07
 - [github link](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System)
-- [배포링크](115.85.182.195) 
+- [배포링크](http://115.85.182.195) 
     - 현재는 대규모 구조 업데이트 예정이라 동작하지 않습니다..
 - 상황에 따른 상태관리의 분리(react cycle, socket)
 - canvas 그리는 방식 수정(전체 그리기 -> 바뀐것만 그리기)
