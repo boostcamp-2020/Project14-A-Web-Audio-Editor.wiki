@@ -116,6 +116,7 @@
 - [[2020-12-07] 13-A팀과의 미팅](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-12-07%5D-%ED%8C%80-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0--(13-A,-14-A))
 
 ### 🔉 Web Audio API
+- [디지털 오디오 기본개념](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%EB%94%94%EC%A7%80%ED%84%B8-%EC%98%A4%EB%94%94%EC%98%A4-%EA%B0%9C%EB%85%90)
 - [AudioContext](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/AudioContext)
 - [AudioBufferSourceNode](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/AudioBufferSourceNode)
 
