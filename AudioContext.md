@@ -43,6 +43,27 @@ susresBtn.onclick = function() {
 - return
     - promise. 이미 close가 되어있었다면 거부된다.
 
+### AudioContext.decodeAudioData()
+- 메소드는 `ArrayBuffer`를 받아서 `AudioBuffer`로 변환하는 메소드이다. 
+- `FileReader.readAsArrayBuffer()` 메소드가 반환하는 `ArrayBuffer`는 한번에 모든 바이너리 데이터를 불러오는 것이 아니라 청크 단위로 불러오기 때문에 `decodeAudioData`도 변환을 동기적으로 해주지는 않는다. 그래서 이 메소드를 사용할 때는 콜백함수를 사용하거나 `Promise`를 사용해야 한다.
+
+- `AudioBuffer` 
+
+  ```
+  AudioBuffer {
+    length: 12225071,
+    duration: 277.2124943310658,
+    sampleRate: 44100,
+    numberOfChannels: 2
+  }
+  ```
+
+  - `sampleRate`: 당연히 샘플 레이트를 의미하고 이 곡의 샘플 레이트는 `44,100hz`이다.
+  - `numberOfChannels`: 이 오디오가 몇개의 채널을 가지고 있는지를 나타내는데 이 파일은 두 개의 채널이 있는 스테레오 채널 오디오 파일이다.
+  - `length`: `피크(Peak)`들의 개수를 의미한다. 피크는 컴퓨터가 샘플링을 진행할 때 전압을 측정한 값을 의미한다.
+    - `duration` * ` sampleRate`의 값과 같다
+  - `duration`: 이 오디오 파일의 재생 길이를 `초`단위로 표시해준다. `그대 돌아오면`은 약 `277초`동안 재생되나보다.
+
 <br>
 
 # BaseAudioContext
