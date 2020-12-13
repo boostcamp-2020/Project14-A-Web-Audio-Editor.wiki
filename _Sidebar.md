@@ -101,7 +101,7 @@
 
 <br>
 
-- [[2020-12-11]-피어세션 20](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Wee4-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-20%EC%A1%B0)
+- [[2020-12-11]-피어세션 20](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Week4-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-20)
 - [[2020-12-11]-피어세션 21](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Week4-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-21)
 
 </details>
