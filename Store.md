@@ -19,20 +19,28 @@
                id: number
                channelData:[....],          
                parsedChannelData: [....],    80만개 => 20만개 => => 음원파일의 샘플링수, 44100(최대, 최소 뽑아내기)
+               fileName: string;
+               fileSize: number;
+               samplerate: number;
+               length: number;
+               duration: number;
+               numberOfChannels: number;
+               channelData: Float32Array;
+               parsedChannelData: number[];
+               buffer: AudioBuffer;  
            },
        ],
        
        audioTrackList = [
-         AudioTrack:   
-             sectionPriorityQueue:?[
+         AudioTrack: [
                  Section(Canvas){
-                   sourceId: Source.id,
-                   channelStartTime : 
-                   channelEndTime :
-                   parsedChannelStartTime : 
-                   parsedChannelEndTime :
-                   startTime : Track안에서의 시작시간
-                   length : Section의 길이 (end - start)
+                   id: number;
+                   trackId: number;
+                   sourceId: nubmer; 
+                   channelStartTime: number;
+                   channelEndTime: number;
+                   trackStartTime(Track안에서의 시작시간): number;
+                   length(Section의 길이 (end - start)): number; 
                    effectList:[
                        effect:{
                            ....
@@ -41,8 +49,7 @@
                    ]
                }
                ...
-             ]
-         },
+             ],
          ...
        ],
        
