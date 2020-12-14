@@ -62,6 +62,14 @@
 - [[2020-12-11]-Daily Scrum](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-12-11%5D-Daily-Scrum)
 </details>
 
+<details><summary> 📆 Week5 Meeting Log</summary>
+
+<br>
+
+- [[2020-12-14]-Daily Scrum](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-12-14%5D-Daily-Scrum)
+
+</details>
+
 ### 📎 Research
 <details><summary> 🔍 References </summary>
 
