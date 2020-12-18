@@ -137,6 +137,7 @@
 - [커밍아웃](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5BActivity%5D---%EC%BB%A4%EB%B0%8D%EC%95%84%EC%9B%83)
 - [정은어록](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%EC%A0%95%EC%9D%80-%EC%96%B4%EB%A1%9D)
 - [인형팀](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5BActivity%5D-%EC%9D%B8%ED%98%95%ED%8C%80)
+- [우진어록](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%EC%9A%B0%EC%A7%84%EC%96%B4%EB%A1%9D)
 
 ### 🗑️ 휴지통
 - [API 문서](https://www.notion.so/API-2eac4712e1814bf09050c6045397bbca)
