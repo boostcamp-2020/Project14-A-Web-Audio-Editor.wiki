@@ -70,6 +70,7 @@
 - [[2020-12-15]-Daily Scrum](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-12-25%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [[2020-12-16]-Daily Scrum](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-12-16%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [[2020-12-17]-Daily Scrum](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-12-17%5D-Daily-Scrum)
+- [[2020-12-18]-Last Daily Scrum](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-12-18%5D-%EB%A7%88%EC%A7%80%EB%A7%89-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 </details>
 
 ### 📎 Research
