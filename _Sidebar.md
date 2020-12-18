@@ -122,6 +122,7 @@
 - [[2020-11-27]-Team 회고록](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5BWeek2---AUDI-%5D-2%EC%A3%BC%EC%B0%A8-%ED%8C%80)
 - [[2020-12-04]-Team 회고록](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-12-04%5D-%ED%8C%80-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 - [[2020-12-11]-Team 회고록](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-12-11%5D--Team-%ED%9A%8C%EA%B3%A0)
+- [[2020-12-18]-Team 회고록](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/Week5-%EB%A7%88%EC%A7%80%EB%A7%89-%ED%8C%80-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 
 ### 📢 기술공유
 - [[2020-12-07] 13-A팀과의 미팅](https://github.com/boostcamp-2020/Project14-A-Web-Audio-Editor/wiki/%5B2020-12-07%5D-%ED%8C%80-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0--(13-A,-14-A))
