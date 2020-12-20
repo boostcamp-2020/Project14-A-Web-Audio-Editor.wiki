@@ -1,6 +1,6 @@
 ## 👨‍👨‍👧 기술 스택
 
-![](https://ifh.cc/g/vP9INy.jpg)
+![](https://ifh.cc/g/XhfrXP.jpg)
 
 ## 프론트 기술 스택 👩‍💻 (많은것이 있었는데요? 없었습니다...)
 - **Web Audio API**
