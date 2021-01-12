@@ -22,3 +22,7 @@
     - Component를 view를 렌더링하는 역할만 가질 수 있도록 비즈니스 로직을 분리한 계층
     - 비즈니스 로직 실행 도중, Store의 state 값의 업데이트가 필요한 경우 업데이트
     - 비즈니스 로직은 Store와 값이 변경되는 로직일 수도 있고, 아닐 수도 있다
+
+## Command 패턴 Undo / Redo
+![image](https://user-images.githubusercontent.com/32856129/104356922-dfc5ed80-554f-11eb-87f3-dd7625ae07ee.png)
+
